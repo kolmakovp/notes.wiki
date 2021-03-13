@@ -1,0 +1,4 @@
+# Не было печали, Docker в ~~SCADA~~ PLC закачали (с)
+* [Wago PFC Generation 2](https://www.wago.com/global/open-automation/modular-software/linux/docker), Wago Touch Panel 600 или Edge Controller: [контейнеры](https://hub.docker.com/u/wagoautomation), https://github.com/WAGO/docker-ipk
+* [Siemens Industrial Edge](https://new.siemens.com/ru/ru/produkty/avtomatizacia/klyuchevye-temy/industrial-edge/simatic-edge.html): технологический модуль TM MFP для SIMATIC S7-1500, панели SIMATIC HMI Unified Comfort или промышленные компьютеры SIMATIC с поддержкой Industrial Edge
+* Phoenix Contact [ПЛК на базе PLCnext Technology](https://www.plcnext-community.net/en/plcnext-news/466-docker-plcnext.html) использует [balenaEngine](https://www.balena.io/engine/): [шустрый старт](https://github.com/PLCnext/Docker_GettingStarted), контроллеры AXC F 1152 и AXC F 2152
